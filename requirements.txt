@@ -1,0 +1,9 @@
+streamlit==1.56.0
+pandas==2.3.3
+openpyxl==3.1.5
+pandasai==2.0.24
+openai==1.109.1
+langchain-openai==1.1.9
+python-dotenv==1.2.2
+PyYAML==6.0.3
+pytest==9.0.3

@@ -1,0 +1,10 @@
+.env
+*.key
+__pycache__/
+.venv/
+venv/
+*.db
+.streamlit/secrets.toml
+.pytest_cache/
+pandasai.log
+exports/
